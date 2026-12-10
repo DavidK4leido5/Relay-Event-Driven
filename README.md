@@ -27,6 +27,18 @@ neon deploy applies neon.ts and writes the branch variables to .env.local.
 
 Open http://localhost:3002.
 
+## GitHub Codespaces
+
+Add these repository Codespaces secrets before opening the Codespace:
+
+- `DATABASE_URL`
+- `DATABASE_URL_UNPOOLED`
+
+The devcontainer installs Go/Node dependencies, builds the Go API and Vite console, and exposes port `3002` publicly as `Relay`. The start script launches the Go server on every Codespace start.
+
+Open a Codespace with https://codespaces.new/DavidK4leido5/Relay-Event-Driven.
+
+
 ## Proof points
 
 - GET /api/health runs a real select 1 and returns { ok: true, database: up }.

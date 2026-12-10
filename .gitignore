@@ -6,6 +6,9 @@ dist/
 .env.*
 !.env.example
 *.tsbuildinfo
-next-env.d.ts
 .DS_Store
+bin/
+relay.exe
+web/node_modules/
+web/dist/
 .neon

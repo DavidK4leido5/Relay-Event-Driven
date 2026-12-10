@@ -3,7 +3,9 @@
   "image": "mcr.microsoft.com/devcontainers/universal:2",
   "postCreateCommand": "bash .devcontainer/post-create.sh",
   "postStartCommand": "bash .devcontainer/start.sh",
-  "forwardPorts": [3002],
+  "forwardPorts": [
+    3002
+  ],
   "portsAttributes": {
     "3002": {
       "label": "Relay",
@@ -13,7 +15,15 @@
   },
   "customizations": {
     "vscode": {
-      "extensions": ["golang.go", "esbenp.prettier-vscode"]
+      "extensions": [
+        "golang.go",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/go:1": {
+      "version": "1.25"
     }
   }
 }

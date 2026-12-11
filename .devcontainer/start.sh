@@ -12,5 +12,5 @@ if pgrep -f "cmd/api" >/dev/null 2>&1; then
   exit 0
 fi
 
-nohup npm start > /tmp/relay.log 2>&1 &
+setsid nohup npm start > /tmp/relay.log 2>&1 < /dev/null &
 echo "Relay starting. Log: /tmp/relay.log"
